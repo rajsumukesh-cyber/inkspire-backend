@@ -1,0 +1,57 @@
+[
+  {
+    "id": "user-1",
+    "name": "Alex Rivera",
+    "username": "alexrivera",
+    "email": "alex@example.com",
+    "passwordHash": "$2a$10$ETf.rriHxdeAfz1wD81LGOpIHFap2/7/7tkh3IxfKaTHnl7tes/A.",
+    "role": "Principal Architect & Tech Writer",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
+    "bio": "Specializing in distributed systems, modern web architecture, and cloud infrastructure.",
+    "createdAt": "2026-01-15T09:00:00.000Z"
+  },
+  {
+    "id": "user-2",
+    "name": "Sophia Chen",
+    "username": "sophiachen",
+    "email": "sophia@example.com",
+    "passwordHash": "$2a$10$YC.lpCTVO5O0tu679HlTB.VL0nYWMGGokGScizZDH6awyMZuUZ1Gi",
+    "role": "Staff Product Designer",
+    "avatar": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80",
+    "bio": "Passionate about crafting intuitive design systems, human-centered UI/UX, and accessibility.",
+    "createdAt": "2026-02-01T10:30:00.000Z"
+  },
+  {
+    "id": "user-3",
+    "name": "Jordan Thorne",
+    "username": "jordanthorne",
+    "email": "jordan@example.com",
+    "passwordHash": "$2a$10$bPhxe9OolzFlO0F1/TCEluLd4TMIudnjPobr.B72SHPzBwqzNm/a.",
+    "role": "Full Stack Engineer",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+    "bio": "Writing code for the web, diving into Node.js ecosystems, and sharing engineering lessons.",
+    "createdAt": "2026-02-10T14:15:00.000Z"
+  },
+  {
+    "id": "user-1786983196137-r3q1",
+    "name": "Jane Developer",
+    "username": "jane_developer",
+    "email": "testuser_1786983195225@example.com",
+    "passwordHash": "$2a$10$eGt2h6LpNG152qWlqSESGuqXN8.RWb06/VnCk63zms4q.5.Pxu2gK",
+    "role": "Senior Engineer",
+    "bio": "Building full stack web apps with Node.js",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-08-17T16:13:16.137Z"
+  },
+  {
+    "id": "user-1786983401074-sv3r",
+    "name": "Frontend Tester",
+    "username": "frontend_tester",
+    "email": "tester_1786983400837@inkspire.dev",
+    "passwordHash": "$2a$10$lj21cdfoL.bhSAfhfN.XcepjGFeIol53MKlYJn.eKbSUNgMKxg0kS",
+    "role": "Staff Engineer & Blogger",
+    "bio": "New member of the InkSpire blogging community.",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
+    "createdAt": "2026-08-17T16:16:41.074Z"
+  }
+]
