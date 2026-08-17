@@ -1,4 +1,4 @@
-# 🚀 InkSpire - Node.js & Express.js REST API Backend
+# 🚀 InkSpire Node.js & Express.js REST API Backend
 
 A scalable, secure, and production-ready RESTful API backend built with **Node.js** and **Express.js** for the **InkSpire** blogging and publishing platform.
 
@@ -10,7 +10,7 @@ A scalable, secure, and production-ready RESTful API backend built with **Node.j
   - Stateless JSON Web Tokens (JWT) for session management.
   - Secure password hashing using `bcryptjs` (salt rounds = 10).
   - Protected routes with custom JWT verification middleware.
-  - Pre-seeded demo accounts for instant 1-click testing.
+  - Pre seeded demo accounts for instant 1-click testing.
 
 - **✍️ Blog Post Management**:
   - Full CRUD operations (Create, Read, Update, Delete).
